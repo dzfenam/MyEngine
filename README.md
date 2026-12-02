@@ -19,7 +19,7 @@ After running these commands, close and reopen your terminal (or Visual Studio).
 ## Building
 
 ```
-git clone <repository_url>
+git clone https://github.com/dzfenam/MyEngine.git 
 cd MyEngine
 cmake --preset default
 cmake --build --preset debug
