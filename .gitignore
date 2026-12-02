@@ -1,0 +1,9 @@
+build/
+build-asan/
+build-xcode/
+vcpkg_installed/
+.vs/
+out/
+*.user
+CMakeUserPresets.json
+worklist.txt
