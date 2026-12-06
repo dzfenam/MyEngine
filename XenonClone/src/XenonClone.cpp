@@ -14,7 +14,7 @@ public:
 
     void Setup(Engine::Window& window) override {
         background = std::make_unique<Engine::ParallaxLayer>("assets/images/Background.bmp", 0.0f, 0.015f);
-        AsteroidBK = std::make_unique<Engine::ParallaxLayer>("assets/images/AsteroidBackground.bmp", 0.0f, -0.02f);
+        AsteroidBK = std::make_unique<Engine::ParallaxLayer>("assets/images/AsteroidBackground.bmp", 0.0f, 0.02f);
 
         // Keyboard
         Engine::InputManager::Bind("MoveUp", "W");

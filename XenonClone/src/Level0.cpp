@@ -69,6 +69,7 @@ void Level0::SpawnPattern(int pattern) {
         SpawnRusher(w * 0.85f, bottom);
         break;
     }
+    
 }
 
 void Level0::OnUpdate(float deltaTime) {

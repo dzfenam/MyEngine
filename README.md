@@ -35,6 +35,7 @@ cd build\XenonClone\Debug
 ```
 
 With Visual Studio: open the folder (*File → Open → Folder*) and press F5.
+May need to regenerate the cache otherwise memory leaks may occur
 
 
 ## Memory Checking (AddressSanitizer)
@@ -42,6 +43,7 @@ With Visual Studio: open the folder (*File → Open → Folder*) and press F5.
 ```
 cmake --preset asan
 cmake --build --preset asan
-build-asan\XenonClone\Debug\XenonClone.exe
+cd build-asan\XenonClone\Debug
+.\XenonClone.exe
 ```
 
